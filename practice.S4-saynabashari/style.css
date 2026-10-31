@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: serif;
+  background-color: #e6ddc8;
+}
+header {
+  width: 1200px;
+  height: 80px;
+  margin: 40px auto 0;
+}
+.willpaterson {
+  width: 120px;
+  height: auto;
+  display: inline-block;
+}
+
+header img {
+  width: 170px;
+  margin-top: 12px;
+}
+nav {
+  display: inline-block;
+  margin-left: 600px;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+  font-size: 24px;
+  margin-left: 40px;
+}
+section {
+  width: 720px;
+  margin: 70px auto 0;
+  text-align: center;
+}
+section h1 {
+  text-align: center;
+  font-size: 55px;
+  line-height: 60px;
+  margin-bottom: 40px;
+}
+section p {
+  font-size: 24px;
+  line-height: 38px;
+  color: #555;
+  margin-bottom: 50px;
+}
+input {
+  width: 650px;
+  height: 70px;
+  display: block;
+  margin: 20px auto 0;
+  border: 2px solid#999;
+  border-radius: 40px;
+  padding-left: 25px;
+  font-size: 22px;
+}
+section h3 {
+  text-align: left;
+  margin-top: 45px;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+.interest {
+  list-style: none;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+.interest li {
+  display: inline-block;
+  margin-right: 35px;
+  font-size: 22px;
+}
+.interest li::before {
+  content: ".";
+  margin: 8px;
+}
+button {
+  width: 650px;
+  height: 70px;
+  margin: 0 auto;
+  border: none;
+  border-radius: 40px;
+  background-color: #d96b46;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+.hero {
+  margin-top: 60px;
+  object-fit: contain;
+}
+h2 {
+  font-size: 42px;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 35px;
+}
+
+.cards h2 {
+  font-size: 42px;
+  margin-bottom: 35px;
+}
+.cards article {
+  width: 700px;
+  height: 110px;
+  border: 1px solid black;
+  border-radius: 15px;
+  margin-bottom: 18px;
+  position: relative;
+}
+.icon {
+  width: 55px;
+  height: 55px;
+  margin-top: 27px;
+  margin-left: 20px;
+  display: inline-block;
+  vertical-align: top;
+}
+.title {
+  font-size: 20px;
+  display: inline-block;
+  margin-left: 20px;
+  margin-top: 30px;
+  vertical-align: top;
+}
+
+.cards .text {
+  font-size: 16px;
+  line-height: 22px;
+  color: black;
+  margin-left: 95px;
+  margin-top: 5px;
+}
+footer {
+  background-color: black;
+  color: white;
+  height: 150px;
+  padding: 30px;
+}
+.copyright {
+  text-align: right;
+  margin-right: 40px;
+}
+.willpatersonn {
+  width: 100px;
+  margin-left: 40px;
+  margin-top: 30px;
+}

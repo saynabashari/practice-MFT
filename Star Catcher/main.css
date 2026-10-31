@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-press-start-2p: "Press Start 2P", system-ui;
+}
+.star {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  user-select: none;
+  line-height: 1;
+  transform-origin: center;
+  animation: star-appear 0.2s ease-out;
+}
+.star:hover {
+  scale: 1.2;
+}
+@keyframes star-appear {
+  from {
+    opacity: 0;
+    scale: 0.3;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}

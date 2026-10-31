@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #2d2d2d;
+}
+header {
+  text-align: left;
+  margin-top: 20px;
+}
+.logo {
+  width: 90px;
+}
+.zeus {
+  width: 520px;
+  margin: 40px auto;
+  text-align: center;
+}
+.zeus h1 {
+  color: black;
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+figure img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+figcaption {
+  margin-top: 10px;
+}
+
+figcaption nav a {
+  color: orangered;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+figcaption p {
+  color: white;
+  font-size: 14px;
+  margin-top: 8px;
+}
+.banner {
+  width: 100%;
+  margin: 40px 0 25px;
+}
+article p {
+  color: white;
+  text-align: justify;
+  line-height: 28px;
+  font-size: 16px;
+}
+.fotter-text {
+  margin-top: 50px;
+  font-size: 18px;
+  color: black;
+}
+.fotter-text a {
+  color: orangered;
+}

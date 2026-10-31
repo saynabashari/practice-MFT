@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Catcher</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="font-press-start-2p min-h-screen bg-purple-950 text-white">
+    <main
+      class="flex min-h-screen flex-col items-center justify-center px-4 py-8"
+    >
+      <!-- Game title -->
+      <h1 class="mb-6 text-center text-2xl leading-loose text-pink-300">
+        START CATCHER
+      </h1>
+      <p class="mb-8 text-center text-[12px] leading-loose text-purple-200">
+        CATCH AS MANY STARS AS YOU CAN
+      </p>
+      <!-- Score and timer -->
+      <section
+        class="mb-5 flex w-full max-w-xl items-center justify-between gap-3"
+      >
+        <!-- Score -->
+        <div
+          class="rounded-xl border-2 border-purple-400 bg-purple-900 px-6 py-4 text-center"
+        >
+          <p class="mb-4 text-[12px] leading-loose text-purple-200">SCORE</p>
+
+          <p id="score" class="text-sm text-yellow-300">0</p>
+        </div>
+
+        <!-- Timer -->
+        <div
+          class="rounded-xl border-2 border-purple-400 bg-purple-900 px-6 py-4 text-center"
+        >
+          <p class="mb-4 text-[12px] leading-loose text-purple-200">TIME</p>
+
+          <p id="timer" class="text-sm text-pink-300">30</p>
+        </div>
+      </section>
+
+      <!-- Game area -->
+      <section
+        id="game-area"
+        class="relative h-96 w-full max-w-xl overflow-hidden rounded-2xl border-2 border-purple-400 shadow-2xl shadow-purple-900/50"
+      >
+        <!-- Start and game over screen -->
+        <div
+          id="game-message"
+          class="absolute inset-0 z-10 flex flex-col items-center justify-center bg-purple-400 px-5 text-center"
+        >
+          <div class="mb-6 text-6xl">⭐️</div>
+
+          <h2
+            id="message-title"
+            class="mb-6 text-sm leading-loose text-pink-300"
+          >
+            READY?
+          </h2>
+
+          <p
+            id="message-description"
+            class="mb-6 text-center text-[10px] leading-loose text-purple-100"
+          >
+            CLICK THE STARS TO EARN POINTS! YOU HAVE 30 SECONDS.
+          </p>
+
+          <button
+            id="start-button"
+            type="button"
+            class="rounded-lg border-2 border-pink-200 bg-pink-400 px-5 py-4 text-[12px] leading-loose text-purple-950 transition hover:scale-105 hover:bg-pink-300 active:scale-95"
+          >
+            START GAME
+          </button>
+        </div>
+      </section>
+
+      <!-- Game instructions -->
+      <p class="mt-6 text-center text-[12px] leading-loose text-purple-300">
+        EACH STAR = 10 POINTS
+      </p>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
